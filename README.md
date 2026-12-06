@@ -12,7 +12,7 @@ I prefer local-first software: my apps collect no telemetry, require no accounts
 
 ## macOS apps
 
-Five apps publicly released and actively maintained, with 35+ releases since October 2026. Each ships as a DMG signed with Developer ID and notarized by Apple, built by an automated release pipeline, and updates itself in one click after verifying the new build's signature and notarization.
+Six apps publicly released and actively maintained, with 35+ releases since October 2026. Each ships as a DMG signed with Developer ID and notarized by Apple, built by an automated release pipeline, and updates itself in one click after verifying the new build's signature and notarization.
 
 | App | What it does | Highlights | Download |
 |---|---|---|---|
@@ -21,12 +21,14 @@ Five apps publicly released and actively maintained, with 35+ releases since Oct
 | <a href="https://mffprojects.com/Portfolio/en/progetti/fanny/"><img src="assets/fanny.png" width="40" height="40" alt=""></a><br>[Fanny](https://mffprojects.com/Portfolio/en/progetti/fanny/) | Mac temperatures and fan control from the menu bar | Every sensor at a glance; automatic, fixed-speed and sensor-curve fan modes; fans return to automatic on quit, crash or sleep; 43 languages. macOS 14+ | [Latest release](https://github.com/DevDreamer99/Fanny-Releases/releases/latest) |
 | <a href="https://mffprojects.com/Portfolio/en/progetti/kambo/"><img src="assets/kambo.png" width="40" height="40" alt=""></a><br>[Kambo](https://mffprojects.com/Portfolio/en/progetti/kambo/) | Converts 160+ currencies and major cryptocurrencies as you type | Rate history, built-in calculator, menu bar converter and desktop widget, works offline with the last rates; 43 languages. macOS 14+ | [Latest release](https://github.com/DevDreamer99/Kambo-Releases/releases/latest) |
 | <a href="https://mffprojects.com/Portfolio/en/progetti/memory-clean/"><img src="assets/memory-clean.png" width="40" height="40" alt=""></a><br>[Memory Clean](https://mffprojects.com/Portfolio/en/progetti/memory-clean/) | Monitors and frees Mac memory from the menu bar | Memory pressure and swap at a glance, automatic cleaning with thresholds, skips cleanups that would not help; 6 languages. macOS 14+ | [Latest release](https://github.com/DevDreamer99/Memory-Clean-Releases/releases/latest) |
+| <a href="https://mffprojects.com/Portfolio/en/progetti/volty/"><img src="assets/volty.png" width="40" height="40" alt=""></a><br>[Volty](https://mffprojects.com/Portfolio/en/progetti/volty/) | Explains your Mac's battery from the menu bar: real charge, health and where the energy goes | Time-left forecast that learns your habits by weekday and hour, live energy flow, per-app usage, daily to monthly history; 2 languages. macOS 14+ | [Latest release](https://github.com/DevDreamer99/Volty-Releases/releases/latest) |
 
 ## iOS apps
 
 | App | What it does | Available |
 |---|---|---|
 | <a href="https://mffprojects.com/Portfolio/en/progetti/foxapp/"><img src="assets/foxapp.png" width="40" height="40" alt=""></a><br>[Fox Racing Team](https://mffprojects.com/Portfolio/en/progetti/foxapp/) | Official app of the Fox Racing Team: news, race calendar, media and a fan game with leaderboard | [App Store](https://apps.apple.com/it/app/fox-racing-team/id6444165774), since 2023 |
+| <a href="https://mffprojects.com/Portfolio/en/progetti/fox-arcade/"><img src="assets/fox-arcade.png" width="40" height="40" alt=""></a><br>[Fox Arcade](https://mffprojects.com/Portfolio/en/progetti/fox-arcade/) | Nine racing-themed arcade mini-games for iPhone, played with one finger, with Game Center leaderboards, seasons and 50+ achievements; 7 languages, no ads, no purchases | [App Store](https://apps.apple.com/it/app/fox-arcade/id6835137335), since 2026 |
 | <a href="https://mffprojects.com/Portfolio/en/progetti/playlistpal/"><img src="assets/playlistpal.png" width="40" height="40" alt=""></a><br>[PlaylistPal](https://mffprojects.com/Portfolio/en/progetti/playlistpal/) | Tracks music submissions to playlists and curators, with countdowns, notifications and widgets | [App Store](https://apps.apple.com/it/app/playlistpal/id6470128277), since 2024 |
 
 ## Web
